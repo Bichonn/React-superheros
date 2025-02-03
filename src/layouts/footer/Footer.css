@@ -1,0 +1,41 @@
+.footer {
+  position: fixed;
+  bottom: -100px; /* Cache le footer en dehors de la vue */
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000; /* Assurez-vous que le footer est au-dessus des autres éléments */
+  transition: bottom 0.3s ease-in-out; /* Ajoutez une transition pour un effet de glissement */
+}
+
+.footer.visible {
+  bottom: 0; /* Affiche le footer */
+}
+
+.footer__content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.footer__nav {
+  display: flex;
+  gap: 15px;
+}
+
+.footer__link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.footer__link:hover {
+  color: #aaa;
+}
